@@ -1,0 +1,22 @@
+.category-filter {
+  margin-bottom: 1.25rem;
+}
+
+.category-filter h3 {
+  margin-bottom: 0.625rem;
+  font-size: 1rem;
+}
+
+.category-filter select {
+    background-color: #fff;
+  width: 100%;
+  padding: 0.5rem;
+  border: 0.0625rem solid #ddd;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.category-filter select:focus {
+  outline: none;
+  border-color: #007bff;
+}
